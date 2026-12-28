@@ -1,0 +1,14 @@
+# Compiled binaries & runtime libs (distributed via GitHub Releases)
+zerodex
+zerodex-det
+libonnxruntime.so.*
+models/*.onnx
+c_helper/onnxruntime_c_api.h
+dist/
+*.deb
+*.tgz
+*.tar.gz
+*.zip
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=ZeroDex
+Comment=离线拍照识物图鉴与二维码扫描
+Exec=/usr/share/ZeroDex/zerodex
+Icon=share/images/zerodex.png
+Terminal=false
+Categories=Utility;
+StartupNotify=false

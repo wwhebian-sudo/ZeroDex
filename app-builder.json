@@ -1,0 +1,21 @@
+{
+  "name": "zerodex",
+  "displayName": "ZeroDex",
+  "version": "1.1.0",
+  "architecture": "arm64",
+  "license": "MIT",
+  "entry": "/usr/share/APPLaunch/applications/zerodex.desktop",
+  "icon": "assets/zerodex_256.png",
+  "store": {
+    "title": "ZeroDex",
+    "summary": "Offline pocket object detection Pokedex for CardputerZero (NanoDet-Plus-m, 80 classes in Chinese).",
+    "categories": ["Utility", "Hardware & IoT"],
+    "share_code": "ZDEX",
+    "screenshots": [
+      "screenshots/01_demo.png",
+      "screenshots/02_demo.png",
+      "screenshots/03_demo.png",
+      "screenshots/04_demo.png"
+    ]
+  }
+}
